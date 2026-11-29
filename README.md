@@ -4,29 +4,53 @@
 
 ### Backend Developer | PHP · Laravel · REST APIs · System Integrations
 
-I'm a Software Development graduate based in Groningen, the Netherlands, focused on building reliable backend applications, REST APIs, and integrations between external platforms.
+I'm Bashir, a Software Development graduate from Alfa-college, based in Groningen, the Netherlands.
 
-I enjoy solving technical problems, connecting different systems, automating workflows, and developing practical software solutions.
+I'm passionate about backend development, building reliable applications, designing REST APIs, and connecting different platforms through integrations and automation.
+
+I enjoy solving technical problems, learning new technologies, and turning ideas into practical software solutions.
+
+---
 
 ## 👨‍💻 About Me
 
 - 🎓 Software Development graduate from Alfa-college.
-- 💻 Focused on PHP, Laravel, backend development, and REST APIs.
-- 🔗 Experience working with third-party API integrations and automation.
-- ⚙️ Worked with Monday.com, GitLab, BookStack, and Slack integrations.
-- 🌐 Familiar with React, JavaScript, Tailwind CSS, and WordPress.
-- 📍 Based in Groningen, Netherlands.
-- 🚀 Continuously improving my software engineering and technical skills.
+- 💻 Focused on Backend Development with PHP and Laravel.
+- 🔌 Experienced in REST APIs, webhooks, and third-party integrations.
+- ⚙️ Interested in automation, system architecture, and databases.
+- 🌍 Based in Groningen, the Netherlands.
+- 🚀 Currently improving my skills in backend engineering, cloud technologies, and system integrations.
 
-## 🛠️ Technical Skills
+---
+
+## 🏆 My Talents
+
+**Talent Assessment – 22 May 2026**
+
+These are my top five talents based on my talent assessment.
+
+| Rank | Talent | Score |
+|---:|---|---:|
+| 🥇 1 | Strijder | 84 |
+| 🥈 2 | Denker | 69 |
+| 🥉 3 | Visionair | 69 |
+| 4 | Drager | 69 |
+| 5 | Raadgever | 68 |
+
+### Talent Overview
+
+![Animated Talent Overview](assets/talenten-animated.gif)
+
+---
+
+## 🛠️ Tech Stack
 
 **Backend**
 - PHP
 - Laravel
-- REST API Development
+- REST APIs
 - MySQL
 - Webhooks
-- API Integrations
 
 **Frontend**
 - JavaScript
@@ -34,46 +58,43 @@ I enjoy solving technical problems, connecting different systems, automating wor
 - HTML5
 - CSS3
 - Tailwind CSS
-- Alpine.js
-- Laravel Blade
 
 **Tools & Platforms**
 - Git & GitHub
 - GitLab
+- Docker
+- WordPress
 - Monday.com
 - Slack
 - BookStack
-- WordPress
-- Docker
-
-## 🚀 Featured Projects
-
-### UZP Laravel
-Laravel-based recruitment platform with backend features, API integrations, and workflow automation.
-
-### GitLab – Monday.com – BookStack Integration
-PHP integrations connecting development workflows, project management, automated documentation, and notifications.
-
-### Talent Diggers
-WordPress plugin featuring a dashboard, REST API endpoints, database functionality, and external API integration.
-
-### Movie Explorer
-React application using the TMDB REST API to search and explore movies.
-
-## 🎯 Current Focus
-
-- Improving Laravel architecture and backend development.
-- Building scalable REST APIs.
-- Developing reliable third-party integrations.
-- Improving software engineering practices.
-- Expanding my knowledge of cloud infrastructure and DevOps.
-
-## 🌐 Connect With Me
-
-- **Portfolio:** [bashirmallaali.com](https://bashirmallaali.com)
-- **GitHub:** [@Bma47](https://github.com/Bma47)
-- **LinkedIn:** [Bashir Malla Ali](https://www.linkedin.com/in/bashir-malla-ali/)
 
 ---
 
-*Building practical software solutions, one project at a time.*
+## 🚀 What I Work On
+
+- Backend applications using Laravel and PHP.
+- REST API development and integrations.
+- Connecting external platforms and automating workflows.
+- Database design and management.
+- WordPress development and customization.
+- Practical software solutions for real-world problems.
+
+---
+
+## 📌 Featured Projects
+
+Explore my repositories and projects:
+
+- [GitHub Repositories](https://github.com/Bma47?tab=repositories)
+- [GitHub Profile](https://github.com/Bma47)
+
+---
+
+## 🤝 Let's Connect
+
+- GitHub: [@Bma47](https://github.com/Bma47)
+- LinkedIn: [Bashir Malla Ali](https://www.linkedin.com/in/bashir-malla-ali/)
+
+---
+
+*Always learning. Always building. Always improving.* 🚀
